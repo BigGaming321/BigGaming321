@@ -8,19 +8,17 @@ const path = require("path");
 /* ───────────────────────── CONFIG ───────────────────────── */
 const PROFILE = { fullName: "June Anthonie Abadia", username: "BigGaming321", status: "six seven", host: "archlinux" };
 
-const PROJECTS = [
-  {
-    name: "E-HAW", lines: ["E-HAW"], repo: "ehaw", visibility: "public",
-    tech: ["HTML", "CSS", "JavaScript"], ghLanguage: "CSS",
-    desc: ["A web-based barangay grievance", "management system."]
-  },
-  {
-    name: "Five Nights at Sir Ryan", lines: ["Five Nights at Sir", "Ryan"], repo: "fivenightsatyupi", visibility: "public",
-    tech: ["C++"], ghLanguage: "C++",
-    desc: ["A Five Nights-inspired", "game project."]
-  }
+// kind: "folder" | "file". locked: true → joke item, never linked (red, PRIVATE, lock icon).
+// url is only used to print the README row; the README itself holds the real links.
+const GH_USER = "https://github.com/" + PROFILE.username;
+const ITEMS = [
+  { kind: "folder", lines: ["E-HAW"], visibility: "public", url: GH_USER + "/ehaw" },
+  { kind: "folder", lines: ["Five Nights at Sir", "Ryan"], visibility: "public", url: GH_USER + "/fivenightsatyupi" },
+  { kind: "folder", lines: ["SECRET"], visibility: "private", locked: true },
+  { kind: "file", lines: ["portfolio-1.txt"], url: GH_USER + "/juanantonio" },  // ← replace if this isn't the right repo
+  { kind: "file", lines: ["portfolio-2.txt"], url: GH_USER + "/portfolio" }       // ← replace if this isn't the right repo
 ];
-const SELECTED = 0; // which folder the window shows as selected
+const SELECTED = 0; // which item the window shows as selected (index into ITEMS)
 
 // placeholder: true → dimmed "NOT SET" card. Remember to link it in README.md once filled.
 const CONTACTS = [
@@ -72,16 +70,30 @@ function icon(name, x, y, size, color, sw = 1.6, op = 1) {
   if (name === "github") return `<g transform="translate(${x} ${y}) scale(${size / 16})" fill="${color}" opacity="${op}">${GH}</g>`;
   return `<g transform="translate(${x} ${y}) scale(${size / 24})" fill="none" stroke="${color}" stroke-width="${(sw * 24) / size}" stroke-linecap="round" stroke-linejoin="round" opacity="${op}">${ICON[name]}</g>`;
 }
-function folder(x, y, size, { selected = false, vis = null, code = true } = {}) {
+function folder(x, y, size, { selected = false, vis = null, code = true, danger = false } = {}) {
   const badge = vis
     ? `<circle cx="55" cy="52" r="5.4" fill="${vis === "public" ? C.green : C.red}" stroke="#071014" stroke-width="1.8"/>`
     : "";
+  const [back, body] = danger ? ["#7d1b2e", "#c92f4c"] : ["#0b6c89", selected ? "#1cc3e8" : "#14a9cc"];
+  const glyph = danger
+    ? `<g>
+        <animateTransform attributeName="transform" type="rotate" values="0 32 43;-9 32 43;9 32 43;-6 32 43;0 32 43;0 32 43" keyTimes="0;.03;.06;.09;.12;1" dur="7s" begin="2s" repeatCount="indefinite"/>
+        <path d="M28 37v-3.5a4 4 0 0 1 8 0V37" fill="none" stroke="#ffe9ed" stroke-width="2.4" stroke-linecap="round"/>
+        <rect x="25" y="37" width="14" height="11" rx="2.5" fill="#ffe9ed"/><circle cx="32" cy="42" r="1.7" fill="${body}"/><path d="M32 42v3" stroke="${body}" stroke-width="1.6" stroke-linecap="round"/></g>`
+    : code ? '<path d="M27 34l-5 5 5 5M37 34l5 5-5 5" fill="none" stroke="#e7fdff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>' : "";
   return `<g transform="translate(${x} ${y}) scale(${size / 64})">
-    <path d="M6 15a5 5 0 0 1 5-5h13.4c1.4 0 2.6.6 3.6 1.6L32.5 16H53a5 5 0 0 1 5 5v3H6z" fill="#0b6c89"/>
-    <rect x="6" y="22" width="52" height="32" rx="5" fill="${selected ? "#1cc3e8" : "#14a9cc"}"/>
+    <path d="M6 15a5 5 0 0 1 5-5h13.4c1.4 0 2.6.6 3.6 1.6L32.5 16H53a5 5 0 0 1 5 5v3H6z" fill="${back}"/>
+    <rect x="6" y="22" width="52" height="32" rx="5" fill="${body}"/>
     <path d="M6.5 27.5h51" stroke="#fff" stroke-opacity=".28" stroke-width="1"/>
-    ${code ? '<path d="M27 34l-5 5 5 5M37 34l5 5-5 5" fill="none" stroke="#e7fdff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>' : ""}
+    ${glyph}
     ${badge}</g>`;
+}
+// text-file icon: a page with a folded corner and text lines (same cyan family, but a page, not a folder)
+function file(x, y, size) {
+  return `<g transform="translate(${x} ${y}) scale(${size / 64})">
+    <path d="M16 6h22l13 13v35a3 3 0 0 1-3 3H16a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z" fill="#0c3a4b" stroke="#2fd0f0" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M38 6v10a3 3 0 0 0 3 3h10" fill="#1cc3e8" fill-opacity=".3" stroke="#2fd0f0" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M20 29h24M20 35h24M20 41h24M20 47h14" stroke="#9eeeff" stroke-width="2.4" stroke-linecap="round"/></g>`;
 }
 function badge(cx, y, vis) {
   const label = vis.toUpperCase();
@@ -94,15 +106,12 @@ const GLOW = (id, sd) => `<filter id="${id}" x="-50%" y="-50%" width="200%" heig
 
 /* ══════════════ DOLPHIN WINDOW (sliced into 4 images) ══════════════ */
 const W = 1000, H = 560;
-const COLS = [ // [file, x, width, alt]
-  ["dolphin-places.svg", 0, 190],
-  ["dolphin-folder-1.svg", 190, 225],
-  ["dolphin-folder-2.svg", 415, 225],
-  ["dolphin-info.svg", 640, 360]
-];
+const PLACES_W = 190, ITEM_W = (W - PLACES_W) / ITEMS.length; // items share the freed width equally
+const COLS = [["dolphin-places.svg", 0, PLACES_W]]
+  .concat(ITEMS.map((_, i) => [`dolphin-item-${i + 1}.svg`, PLACES_W + i * ITEM_W, ITEM_W]));
 
 function dolphin() {
-  const sel = PROJECTS[SELECTED];
+  const sel = ITEMS[SELECTED];
   const o = [];
   o.push(`<defs>${GLOW("g", 7)}${GLOW("g2", 3)}</defs>`);
   // window
@@ -129,7 +138,6 @@ function dolphin() {
 
   // panes
   o.push(`<rect x="1" y="86.5" width="189" height="441" fill="#000" fill-opacity=".22"/><path d="M190 86v442" stroke="${C.cyan}" stroke-opacity=".09"/>`);
-  o.push(`<rect x="640" y="86.5" width="359" height="441" fill="#000" fill-opacity=".22"/><path d="M640 86v442" stroke="${C.cyan}" stroke-opacity=".09"/>`);
 
   // sidebar
   const title = (t, y) => `<text x="16" y="${y}" class="s" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="${C.dim}">${t}</text>`;
@@ -149,55 +157,27 @@ function dolphin() {
   o.push(item("drive", "archlinux", 406, false,
     `<rect x="130" y="404" width="40" height="4" rx="2" fill="${C.cyan}" fill-opacity=".14"/><rect x="130" y="404" width="15" height="4" rx="2" fill="${C.blue}"/>`));
 
-  // folders (centre)
-  PROJECTS.slice(0, 2).forEach((p, i) => {
-    const cx = 190 + 112.5 + i * 225;
-    const isSel = i === SELECTED;
+  // items (folders + files) fill the whole grid
+  ITEMS.forEach((p, i) => {
+    const cx = PLACES_W + ITEM_W / 2 + i * ITEM_W;
+    const isSel = i === SELECTED && !p.locked; // locked items never get a highlight
+    const folderLike = p.kind === "folder";
     if (isSel) {
-      o.push(`<rect x="${cx - 76}" y="104" width="152" height="${p.lines.length > 1 ? 170 : 154}" rx="10" fill="${C.cyan}" opacity=".2" filter="url(#g)">
+      const h = p.lines.length > 1 ? 170 : 154;
+      o.push(`<rect x="${cx - 76}" y="104" width="152" height="${h}" rx="10" fill="${C.cyan}" opacity=".2" filter="url(#g)">
         <animate attributeName="opacity" values=".12;.26;.12" dur="3.6s" repeatCount="indefinite"/></rect>`);
-      o.push(`<rect x="${cx - 76}" y="104" width="152" height="${p.lines.length > 1 ? 170 : 154}" rx="10" fill="${C.cyan}" fill-opacity=".11" stroke="${C.cyan}" stroke-opacity=".6"/>`);
+      o.push(`<rect x="${cx - 76}" y="104" width="152" height="${h}" rx="10" fill="${C.cyan}" fill-opacity=".11" stroke="${C.cyan}" stroke-opacity=".6"/>`);
       o.push(`<g filter="url(#g2)" opacity=".45">${folder(cx - 40, 118, 80, { selected: true })}</g>`);
     }
-    o.push(folder(cx - 40, 118, 80, { selected: isSel, vis: p.visibility }));
+    o.push(folderLike ? folder(cx - 40, 118, 80, { selected: isSel, vis: p.visibility, danger: !!p.locked }) : file(cx - 40, 118, 80));
     p.lines.forEach((ln, k) =>
-      o.push(`<text x="${cx}" y="${222 + k * 17}" text-anchor="middle" class="s" font-size="13.5" font-weight="${isSel ? 600 : 400}" fill="${C.hi}">${esc(ln)}</text>`));
-    o.push(badge(cx, 232 + (p.lines.length - 1) * 17, p.visibility));
+      o.push(`<text x="${cx}" y="${222 + k * 17}" text-anchor="middle" class="s" font-size="13.5" font-weight="${isSel ? 600 : 400}" fill="${p.locked ? "#ff8a9d" : C.hi}">${esc(ln)}</text>`));
+    if (folderLike) o.push(badge(cx, 232 + (p.lines.length - 1) * 17, p.visibility));
   });
-
-  // information panel
-  const ix = 662, icx = 820;
-  o.push(folder(icx - 44, 98, 88, { selected: true, vis: sel.visibility }));
-  o.push(`<text x="${icx}" y="206" text-anchor="middle" class="s" font-size="17" font-weight="700" fill="${C.hi}">${esc(sel.name)}</text>`);
-  o.push(badge(icx, 216, sel.visibility));
-  sel.desc.forEach((d, k) => o.push(`<text x="${icx}" y="${258 + k * 19}" text-anchor="middle" class="s" font-size="13.5" fill="${C.text}">${esc(d)}</text>`));
-  const by = 258 + sel.desc.length * 19 - 4;
-  o.push(`<rect x="${ix}" y="${by}" width="316" height="38" rx="8" fill="${C.cyan}" fill-opacity=".09" stroke="${C.cyan}" stroke-opacity=".5"/>`);
-  o.push(icon("github", icx - 76, by + 11, 16, C.cyan));
-  o.push(`<text x="${icx - 52}" y="${by + 24}" class="s" font-size="14" font-weight="700" fill="${C.cyan}">Open Repository</text>`);
-  o.push(icon("external", icx + 76, by + 12, 14, C.cyan));
-  o.push(`<text x="${icx}" y="${by + 58}" text-anchor="middle" class="s" font-size="11.5" fill="${C.dim}">Opens github.com in a new tab.</text>`);
-  const my = by + 72;
-  o.push(`<path d="M${ix} ${my}h316" stroke="${C.cyan}" stroke-opacity=".09"/>`);
-  const label = (t, x, y) => `<text x="${x}" y="${y}" class="s" font-size="9.8" font-weight="700" letter-spacing="1" fill="${C.dim}">${t}</text>`;
-  o.push(label("FRAMEWORK / LANGUAGE", ix, my + 20));
-  let chipX = ix;
-  sel.tech.forEach((t) => {
-    const w = t.length * 7 + 16;
-    o.push(`<rect x="${chipX}" y="${my + 28}" width="${w}" height="21" rx="5" fill="${C.cyan}" fill-opacity=".06" stroke="${C.cyan}" stroke-opacity=".3"/>
-      <text x="${chipX + w / 2}" y="${my + 42.5}" text-anchor="middle" class="m" font-size="11.5" fill="${C.soft}">${esc(t)}</text>`);
-    chipX += w + 6;
-  });
-  o.push(label("GITHUB LANGUAGE", ix, my + 72));
-  o.push(`<text x="${ix}" y="${my + 90}" class="s" font-size="13" fill="${C.text}">${esc(sel.ghLanguage)}</text>`);
-  o.push(label("VISIBILITY", ix + 170, my + 72));
-  o.push(`<text x="${ix + 170}" y="${my + 90}" class="s" font-size="13" font-weight="700" fill="${sel.visibility === "public" ? C.green : "#ff6b83"}">${sel.visibility === "public" ? "Public" : "Private"}</text>`);
-  o.push(label("REPOSITORY", ix, my + 114));
-  o.push(`<text x="${ix}" y="${my + 132}" class="m" font-size="12" fill="${C.blue}">${PROFILE.username}/${esc(sel.repo)}</text>`);
 
   // status bar
   o.push(`<path d="M1 528h998" stroke="${C.cyan}" stroke-opacity=".09"/>`);
-  o.push(`<text x="14" y="548" class="m" font-size="11.5" fill="${C.muted}">“${esc(sel.name)}” selected · ${PROJECTS.length} folders · ~/Projects</text>`);
+  o.push(`<text x="14" y="548" class="m" font-size="11.5" fill="${C.muted}">“${esc(sel.lines.join(" "))}” selected · ${ITEMS.length} items · ~/Projects</text>`);
   o.push(`<text x="876" y="548" text-anchor="end" class="m" font-size="11.5" fill="${C.muted}">Zoom</text>`);
   o.push(`<rect x="888" y="542" width="96" height="4" rx="2" fill="${C.cyan}" fill-opacity=".18"/><rect x="888" y="542" width="34" height="4" rx="2" fill="${C.cyan}"/><circle cx="922" cy="544" r="6" fill="${C.cyan}"/>`);
   return o.join("\n");
@@ -206,6 +186,21 @@ function dolphin() {
 const body = dolphin();
 COLS.forEach(([file, x, w]) =>
   write(file, `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${H}" viewBox="${x} 0 ${w} ${H}">${STYLE}${body}</svg>`));
+
+// Print the README row (all <a>/<img> must stay on ONE line, no whitespace between them).
+const pct = (w) => +(w / W * 100).toFixed(2) + "%";
+const altOf = (it) => {
+  const n = it.lines.join(" ");
+  if (it.locked) return `🔒 ${n}/ — PRIVATE folder. Permission denied (not a link).`;
+  if (it.kind === "folder") return `📁 ${n}/ — ${it.visibility.toUpperCase()} folder. Opens the ${it.url.split("/").pop()} repository.`;
+  return `📄 ${n} — text file. Opens the ${it.url.split("/").pop()} repository.`;
+};
+const row = [`<a href="${GH_USER}?tab=repositories"><img src="assets/dolphin-places.svg" width="${pct(PLACES_W)}" alt="Places: Home, Desktop, Documents, Downloads, Projects (active), Trash · Remote: GitHub · Devices: archlinux"></a>`]
+  .concat(ITEMS.map((it, i) => {
+    const img = `<img src="assets/dolphin-item-${i + 1}.svg" width="${pct(ITEM_W)}" alt="${altOf(it)}"${it.locked ? ' aria-disabled="true"' : ""}>`;
+    return it.locked ? img : `<a href="${it.url}" target="_blank" rel="noopener noreferrer">${img}</a>`;
+  })).join("");
+console.log("\nREADME row:\n<p>" + row + "</p>\n");
 
 /* ══════════════ TERMINAL (NAME section) ══════════════ */
 function terminal() {

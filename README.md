@@ -4,22 +4,28 @@
 <p><img src="assets/terminal.svg" width="100%" alt="[BigGaming321@archlinux ~]$ whoami → June Anthonie Abadia · echo $USERNAME → BigGaming321 · echo $STATUS → six seven"></p>
 
 <!-- ═══════════════════════ 02 · PROJECTS ═══════════════════════
-     The Dolphin window is one drawing cut into four slices so each
+     The Dolphin window is one drawing cut into six slices so each
      folder can be its own link. Keep the four <a> tags on ONE line:
-     any whitespace between them would open gaps in the window. -->
+     any whitespace between them would open gaps in the window.
+     SECRET (item 3) is an <img> with NO link on purpose: it is the locked joke folder.
+     portfolio-1.txt → juanantonio repo, portfolio-2.txt → portfolio repo.
+     If either URL is wrong, edit ITEMS in tools/build.js and re-run it. -->
 <p><img src="assets/header-projects.svg" width="100%" alt="02 · PROJECTS — /home/BigGaming321/Projects"></p>
 
-<p><a href="https://github.com/BigGaming321?tab=repositories"><img src="assets/dolphin-places.svg" width="19%" alt="Places: Home, Desktop, Documents, Downloads, Projects (active), Trash · Remote: GitHub · Devices: archlinux"></a><a href="https://github.com/BigGaming321/ehaw"><img src="assets/dolphin-folder-1.svg" width="22.5%" alt="📁 E-HAW/ — PUBLIC (selected)"></a><a href="https://github.com/BigGaming321/fivenightsatyupi"><img src="assets/dolphin-folder-2.svg" width="22.5%" alt="📁 Five Nights at Sir Ryan/ — PUBLIC"></a><a href="https://github.com/BigGaming321/ehaw"><img src="assets/dolphin-info.svg" width="36%" alt="Information: E-HAW — A web-based barangay grievance management system · HTML, CSS, JavaScript · Public · Open Repository"></a></p>
+<p><a href="https://github.com/BigGaming321?tab=repositories"><img src="assets/dolphin-places.svg" width="19%" alt="Places: Home, Desktop, Documents, Downloads, Projects (active), Trash · Remote: GitHub · Devices: archlinux"></a><a href="https://github.com/BigGaming321/ehaw" target="_blank" rel="noopener noreferrer"><img src="assets/dolphin-item-1.svg" width="16.2%" alt="📁 E-HAW/ — PUBLIC folder. Opens the ehaw repository."></a><a href="https://github.com/BigGaming321/fivenightsatyupi" target="_blank" rel="noopener noreferrer"><img src="assets/dolphin-item-2.svg" width="16.2%" alt="📁 Five Nights at Sir Ryan/ — PUBLIC folder. Opens the fivenightsatyupi repository."></a><img src="assets/dolphin-item-3.svg" width="16.2%" alt="🔒 SECRET/ — PRIVATE folder. Permission denied (not a link)." aria-disabled="true"><a href="https://github.com/BigGaming321/juanantonio" target="_blank" rel="noopener noreferrer"><img src="assets/dolphin-item-4.svg" width="16.2%" alt="📄 portfolio-1.txt — text file. Opens the juanantonio repository."></a><a href="https://github.com/BigGaming321/portfolio" target="_blank" rel="noopener noreferrer"><img src="assets/dolphin-item-5.svg" width="16.2%" alt="📄 portfolio-2.txt — text file. Opens the portfolio repository."></a></p>
 
-<p align="center"><sub><code>click a folder to open its repository · expand an entry below for details</code></sub></p>
+<p align="center"><sub><code>click a folder or file to open its repository · SECRET is locked · expand an entry below for details</code></sub></p>
 
 ```text
-[BigGaming321@archlinux ~]$ tree -d ~/Projects
+[BigGaming321@archlinux ~]$ tree ~/Projects
 /home/BigGaming321/Projects
 ├── E-HAW/
-└── Five Nights at Sir Ryan/
+├── Five Nights at Sir Ryan/
+├── SECRET/
+├── portfolio-1.txt
+└── portfolio-2.txt
 
-2 directories
+3 directories, 2 files
 ```
 
 <details>
