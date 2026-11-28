@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="62" viewBox="0 0 330 62"><style>.m{font-family:'JetBrains Mono','Cascadia Code',Consolas,'DejaVu Sans Mono',Menlo,monospace}.s{font-family:'Segoe UI',Inter,'Helvetica Neue',Helvetica,Arial,sans-serif}</style>
+<rect x=".5" y=".5" width="329" height="61" rx="10" fill="#070b0e" stroke="#00ffff" stroke-opacity=".2" stroke-dasharray="4 4"/>
+<g opacity=".5">
+<rect x="12" y="12" width="38" height="38" rx="9" fill="#ffffff" fill-opacity=".04"/>
+<g transform="translate(22 22) scale(0.75)" fill="none" stroke="#4a6570" stroke-width="2.1333333333333337" stroke-linecap="round" stroke-linejoin="round" opacity="1"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></g>
+<text x="62" y="28" class="s" font-size="13.5" font-weight="700" fill="#e8fbff">LinkedIn</text>
+<text x="62" y="46" class="m" font-size="11.2" fill="#7d9ca8">linkedin.com/in/your-handle</text>
+</g>
+<text x="316" y="35" text-anchor="end" class="m" font-size="9.5" letter-spacing="1.2" fill="#4a6570">NOT SET</text>
+</svg>

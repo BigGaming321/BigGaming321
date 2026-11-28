@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="225" height="560" viewBox="415 0 225 560"><style>.m{font-family:'JetBrains Mono','Cascadia Code',Consolas,'DejaVu Sans Mono',Menlo,monospace}.s{font-family:'Segoe UI',Inter,'Helvetica Neue',Helvetica,Arial,sans-serif}</style><defs><filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7"/></filter><filter id="g2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter></defs>
+<rect x=".5" y=".5" width="999" height="559" rx="12" fill="#090e12" stroke="#00ffff" stroke-opacity=".38"/>
+<path d="M1 40h998" stroke="#00ffff" stroke-opacity=".09"/>
+<g transform="translate(14 12) scale(0.6666666666666666)" fill="none" stroke="#00ffff" stroke-width="2.4000000000000004" stroke-linecap="round" stroke-linejoin="round" opacity="1"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M10 12l-2 2 2 2M14 12l2 2-2 2"/></g>
+<text x="500" y="25" text-anchor="middle" class="s" font-size="13" font-weight="600" fill="#f0feff">Projects — Dolphin</text>
+<g transform="translate(940 13) scale(0.5833333333333334)" fill="none" stroke="#7d9ca8" stroke-width="2.7428571428571433" stroke-linecap="round" stroke-linejoin="round" opacity="1"><rect x="5" y="5" width="14" height="14" rx="1.5"/></g>
+<g transform="translate(968 13) scale(0.5833333333333334)" fill="none" stroke="#7d9ca8" stroke-width="2.7428571428571433" stroke-linecap="round" stroke-linejoin="round" opacity="1"><path d="M6 6l12 12M18 6L6 18"/></g>
+<path d="M1 86h998" stroke="#00ffff" stroke-opacity=".09"/>
+<g transform="translate(14 55) scale(0.6666666666666666)" fill="none" stroke="#7d9ca8" stroke-width="2.4000000000000004" stroke-linecap="round" stroke-linejoin="round" opacity="1"><path d="M15 5l-7 7 7 7"/></g>
+<g transform="translate(44 55) scale(0.6666666666666666)" fill="none" stroke="#7d9ca8" stroke-width="2.4000000000000004" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"><path d="M9 5l7 7-7 7"/></g>
+<g transform="translate(74 55) scale(0.6666666666666666)" fill="none" stroke="#7d9ca8" stroke-width="2.4000000000000004" stroke-linecap="round" stroke-linejoin="round" opacity="1"><path d="M5 15l7-7 7 7"/></g>
+<rect x="104" y="48" width="686" height="30" rx="6" fill="#000" fill-opacity=".45" stroke="#00ffff" stroke-opacity=".16"/>
+<text x="118" y="67.5" class="m" font-size="12.5" fill="#7d9ca8">/ <tspan fill="#4a6570">›</tspan> home <tspan fill="#4a6570">›</tspan> BigGaming321 <tspan fill="#4a6570">›</tspan> <tspan fill="#00ffff">Projects</tspan></text>
+<rect x="800" y="48" width="30" height="30" rx="6" fill="#00ffff" fill-opacity=".12" stroke="#00ffff" stroke-opacity=".26"/>
+<g transform="translate(807 55) scale(0.6666666666666666)" fill="none" stroke="#00ffff" stroke-width="2.4000000000000004" stroke-linecap="round" stroke-linejoin="round" opacity="1"><rect x="4" y="4" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"/></g>
+<g transform="translate(839 55) scale(0.6666666666666666)" fill="none" stroke="#7d9ca8" stroke-width="2.4000000000000004" stroke-linecap="round" stroke-linejoin="round" opacity="1"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></g>
+<rect x="868" y="48" width="120" height="30" rx="6" fill="#000" fill-opacity=".45" stroke="#00ffff" stroke-opacity=".16"/>
+<g transform="translate(877 56) scale(0.5833333333333334)" fill="none" stroke="#7d9ca8" stroke-width="2.7428571428571433" stroke-linecap="round" stroke-linejoin="round" opacity="1"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></g>
+<text x="898" y="67" class="s" font-size="12.5" fill="#4a6570">Filter…</text>
+<rect x="1" y="86.5" width="189" height="441" fill="#000" fill-opacity=".22"/><path d="M190 86v442" stroke="#00ffff" stroke-opacity=".09"/>
+<rect x="640" y="86.5" width="359" height="441" fill="#000" fill-opacity=".22"/><path d="M640 86v442" stroke="#00ffff" stroke-opacity=".09"/>
+<text x="16" y="112" class="s" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#4a6570">PLACES</text>
+<g transform="translate(18 126) scale(0.6666666666666666)" fill="none" stroke="#60cfff" stroke-width="2.4000000000000004" stroke-linecap="round" stroke-linejoin="round" opacity="1"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></g><text x="44" y="138.5" class="s" font-size="13" fill="#d6f6ff">Home</text>
+<g transform="translate(18 155) scale(0.6666666666666666)" fill="none" stroke="#60cfff" stroke-width="2.4000000000000004" stroke-linecap="round" stroke-linejoin="round" opacity="1"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></g><text x="44" y="167.5" class="s" font-size="13" fill="#d6f6ff">Desktop</text>
+<g transform="translate(18 184) scale(0.6666666666666666)" fill="none" stroke="#60cfff" stroke-width="2.4000000000000004" stroke-linecap="round" stroke-linejoin="round" opacity="1"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></g><text x="44" y="196.5" class="s" font-size="13" fill="#d6f6ff">Documents</text>
+<g transform="translate(18 213) scale(0.6666666666666666)" fill="none" stroke="#60cfff" stroke-width="2.4000000000000004" stroke-linecap="round" stroke-linejoin="round" opacity="1"><path d="M12 4v11M7 10l5 5 5-5"/><path d="M4 19h16"/></g><text x="44" y="225.5" class="s" font-size="13" fill="#d6f6ff">Downloads</text>
+<rect x="7" y="237" width="176" height="26" rx="6" fill="#00ffff" fill-opacity=".13"/><rect x="7" y="237" width="2" height="26" fill="#00ffff"/><g transform="translate(18 242) scale(0.6666666666666666)" fill="none" stroke="#00ffff" stroke-width="2.4000000000000004" stroke-linecap="round" stroke-linejoin="round" opacity="1"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M10 12l-2 2 2 2M14 12l2 2-2 2"/></g><text x="44" y="254.5" class="s" font-size="13" fill="#00ffff">Projects</text>
+<g transform="translate(18 271) scale(0.6666666666666666)" fill="none" stroke="#60cfff" stroke-width="2.4000000000000004" stroke-linecap="round" stroke-linejoin="round" opacity="1"><path d="M4 7h16M10 11v6M14 11v6"/><path d="M6 7l1 13h10l1-13M9 7V4h6v3"/></g><text x="44" y="283.5" class="s" font-size="13" fill="#d6f6ff">Trash</text>
+<text x="16" y="324" class="s" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#4a6570">REMOTE</text>
+<g transform="translate(18 338) scale(1)" fill="#60cfff" opacity="1"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></g><text x="44" y="350.5" class="s" font-size="13" fill="#d6f6ff">GitHub</text><g transform="translate(162 340) scale(0.5)" fill="none" stroke="#4a6570" stroke-width="3.2000000000000006" stroke-linecap="round" stroke-linejoin="round" opacity="1"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></g>
+<text x="16" y="384" class="s" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#4a6570">DEVICES</text>
+<g transform="translate(18 398) scale(0.6666666666666666)" fill="none" stroke="#60cfff" stroke-width="2.4000000000000004" stroke-linecap="round" stroke-linejoin="round" opacity="1"><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M5 13l2-8h10l2 8"/></g><text x="44" y="410.5" class="s" font-size="13" fill="#d6f6ff">archlinux</text><rect x="130" y="404" width="40" height="4" rx="2" fill="#00ffff" fill-opacity=".14"/><rect x="130" y="404" width="15" height="4" rx="2" fill="#60cfff"/>
+<rect x="226.5" y="104" width="152" height="154" rx="10" fill="#00ffff" opacity=".2" filter="url(#g)">
+<animate attributeName="opacity" values=".12;.26;.12" dur="3.6s" repeatCount="indefinite"/></rect>
+<rect x="226.5" y="104" width="152" height="154" rx="10" fill="#00ffff" fill-opacity=".11" stroke="#00ffff" stroke-opacity=".6"/>
+<g filter="url(#g2)" opacity=".45"><g transform="translate(262.5 118) scale(1.25)">
+<path d="M6 15a5 5 0 0 1 5-5h13.4c1.4 0 2.6.6 3.6 1.6L32.5 16H53a5 5 0 0 1 5 5v3H6z" fill="#0b6c89"/>
+<rect x="6" y="22" width="52" height="32" rx="5" fill="#1cc3e8"/>
+<path d="M6.5 27.5h51" stroke="#fff" stroke-opacity=".28" stroke-width="1"/>
+<path d="M27 34l-5 5 5 5M37 34l5 5-5 5" fill="none" stroke="#e7fdff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g></g>
+<g transform="translate(262.5 118) scale(1.25)">
+<path d="M6 15a5 5 0 0 1 5-5h13.4c1.4 0 2.6.6 3.6 1.6L32.5 16H53a5 5 0 0 1 5 5v3H6z" fill="#0b6c89"/>
+<rect x="6" y="22" width="52" height="32" rx="5" fill="#1cc3e8"/>
+<path d="M6.5 27.5h51" stroke="#fff" stroke-opacity=".28" stroke-width="1"/>
+<path d="M27 34l-5 5 5 5M37 34l5 5-5 5" fill="none" stroke="#e7fdff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="55" cy="52" r="5.4" fill="#39ff8a" stroke="#071014" stroke-width="1.8"/></g>
+<text x="302.5" y="222" text-anchor="middle" class="s" font-size="13.5" font-weight="600" fill="#f0feff">E-HAW</text>
+<rect x="274.7" y="232" width="55.599999999999994" height="17" rx="8.5" fill="#39ff8a" fill-opacity=".08" stroke="#39ff8a" stroke-opacity=".4"/>
+<text x="302.5" y="244.2" text-anchor="middle" class="m" font-size="9.5" font-weight="700" letter-spacing="1" fill="#39ff8a">PUBLIC</text>
+<g transform="translate(487.5 118) scale(1.25)">
+<path d="M6 15a5 5 0 0 1 5-5h13.4c1.4 0 2.6.6 3.6 1.6L32.5 16H53a5 5 0 0 1 5 5v3H6z" fill="#0b6c89"/>
+<rect x="6" y="22" width="52" height="32" rx="5" fill="#14a9cc"/>
+<path d="M6.5 27.5h51" stroke="#fff" stroke-opacity=".28" stroke-width="1"/>
+<path d="M27 34l-5 5 5 5M37 34l5 5-5 5" fill="none" stroke="#e7fdff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="55" cy="52" r="5.4" fill="#39ff8a" stroke="#071014" stroke-width="1.8"/></g>
+<text x="527.5" y="222" text-anchor="middle" class="s" font-size="13.5" font-weight="400" fill="#f0feff">Five Nights at Sir</text>
+<text x="527.5" y="239" text-anchor="middle" class="s" font-size="13.5" font-weight="400" fill="#f0feff">Ryan</text>
+<rect x="499.7" y="249" width="55.599999999999994" height="17" rx="8.5" fill="#39ff8a" fill-opacity=".08" stroke="#39ff8a" stroke-opacity=".4"/>
+<text x="527.5" y="261.2" text-anchor="middle" class="m" font-size="9.5" font-weight="700" letter-spacing="1" fill="#39ff8a">PUBLIC</text>
+<g transform="translate(776 98) scale(1.375)">
+<path d="M6 15a5 5 0 0 1 5-5h13.4c1.4 0 2.6.6 3.6 1.6L32.5 16H53a5 5 0 0 1 5 5v3H6z" fill="#0b6c89"/>
+<rect x="6" y="22" width="52" height="32" rx="5" fill="#1cc3e8"/>
+<path d="M6.5 27.5h51" stroke="#fff" stroke-opacity=".28" stroke-width="1"/>
+<path d="M27 34l-5 5 5 5M37 34l5 5-5 5" fill="none" stroke="#e7fdff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="55" cy="52" r="5.4" fill="#39ff8a" stroke="#071014" stroke-width="1.8"/></g>
+<text x="820" y="206" text-anchor="middle" class="s" font-size="17" font-weight="700" fill="#f0feff">E-HAW</text>
+<rect x="792.2" y="216" width="55.599999999999994" height="17" rx="8.5" fill="#39ff8a" fill-opacity=".08" stroke="#39ff8a" stroke-opacity=".4"/>
+<text x="820" y="228.2" text-anchor="middle" class="m" font-size="9.5" font-weight="700" letter-spacing="1" fill="#39ff8a">PUBLIC</text>
+<text x="820" y="258" text-anchor="middle" class="s" font-size="13.5" fill="#d6f6ff">A web-based barangay grievance</text>
+<text x="820" y="277" text-anchor="middle" class="s" font-size="13.5" fill="#d6f6ff">management system.</text>
+<rect x="662" y="292" width="316" height="38" rx="8" fill="#00ffff" fill-opacity=".09" stroke="#00ffff" stroke-opacity=".5"/>
+<g transform="translate(744 303) scale(1)" fill="#00ffff" opacity="1"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></g>
+<text x="768" y="316" class="s" font-size="14" font-weight="700" fill="#00ffff">Open Repository</text>
+<g transform="translate(896 304) scale(0.5833333333333334)" fill="none" stroke="#00ffff" stroke-width="2.7428571428571433" stroke-linecap="round" stroke-linejoin="round" opacity="1"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></g>
+<text x="820" y="350" text-anchor="middle" class="s" font-size="11.5" fill="#4a6570">Opens github.com in a new tab.</text>
+<path d="M662 364h316" stroke="#00ffff" stroke-opacity=".09"/>
+<text x="662" y="384" class="s" font-size="9.8" font-weight="700" letter-spacing="1" fill="#4a6570">FRAMEWORK / LANGUAGE</text>
+<rect x="662" y="392" width="44" height="21" rx="5" fill="#00ffff" fill-opacity=".06" stroke="#00ffff" stroke-opacity=".3"/>
+<text x="684" y="406.5" text-anchor="middle" class="m" font-size="11.5" fill="#7ff9ff">HTML</text>
+<rect x="712" y="392" width="37" height="21" rx="5" fill="#00ffff" fill-opacity=".06" stroke="#00ffff" stroke-opacity=".3"/>
+<text x="730.5" y="406.5" text-anchor="middle" class="m" font-size="11.5" fill="#7ff9ff">CSS</text>
+<rect x="755" y="392" width="86" height="21" rx="5" fill="#00ffff" fill-opacity=".06" stroke="#00ffff" stroke-opacity=".3"/>
+<text x="798" y="406.5" text-anchor="middle" class="m" font-size="11.5" fill="#7ff9ff">JavaScript</text>
+<text x="662" y="436" class="s" font-size="9.8" font-weight="700" letter-spacing="1" fill="#4a6570">GITHUB LANGUAGE</text>
+<text x="662" y="454" class="s" font-size="13" fill="#d6f6ff">CSS</text>
+<text x="832" y="436" class="s" font-size="9.8" font-weight="700" letter-spacing="1" fill="#4a6570">VISIBILITY</text>
+<text x="832" y="454" class="s" font-size="13" font-weight="700" fill="#39ff8a">Public</text>
+<text x="662" y="478" class="s" font-size="9.8" font-weight="700" letter-spacing="1" fill="#4a6570">REPOSITORY</text>
+<text x="662" y="496" class="m" font-size="12" fill="#60cfff">BigGaming321/ehaw</text>
+<path d="M1 528h998" stroke="#00ffff" stroke-opacity=".09"/>
+<text x="14" y="548" class="m" font-size="11.5" fill="#7d9ca8">“E-HAW” selected · 2 folders · ~/Projects</text>
+<text x="876" y="548" text-anchor="end" class="m" font-size="11.5" fill="#7d9ca8">Zoom</text>
+<rect x="888" y="542" width="96" height="4" rx="2" fill="#00ffff" fill-opacity=".18"/><rect x="888" y="542" width="34" height="4" rx="2" fill="#00ffff"/><circle cx="922" cy="544" r="6" fill="#00ffff"/></svg>
